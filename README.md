@@ -1,0 +1,2 @@
+# magpool.github.io
+MagPool
